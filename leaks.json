@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:09:45.453064+00:00",
+  "updated_at": "2026-11-30T10:09:17.383228+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -957,6 +957,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 29 Nov 2026 19:28:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "ae3387a43003c338",
+      "title": "Item Shop, Epic Content Pages - +89 new (Rosalind's Rose Bag, Bedtime Brawl, Oathbound, King's Piece, Sgt. Snooze, +84 more) - -126 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 30 Nov 2026 01:31:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
