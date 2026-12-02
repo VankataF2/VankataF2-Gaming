@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:36:02.678120+00:00",
+  "updated_at": "2026-12-02T12:09:43.548472+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -987,6 +987,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 30 Nov 2026 23:56:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "eab3e2d2926a7507",
+      "title": "Item Shop, Epic Content Pages - +60 new (Rat Lantern, 360, Double Fang, Woke Up, Road Flair, +55 more) - -87 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Tue, 01 Dec 2026 14:12:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
