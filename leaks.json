@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:09:43.548472+00:00",
+  "updated_at": "2026-12-03T15:11:24.590584+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -997,6 +997,36 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 01 Dec 2026 14:12:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "c8495c658033975b",
+      "title": "Fortnite x Family Guy: Santa Outfits Teased",
+      "source": "Fortnite News",
+      "url": "https://fortnitenews.com/fortnite-x-family-guy-santa-outfits-teased/",
+      "date": "Wed, 02 Dec 2026 23:45:56 GMT",
+      "type": "news",
+      "label": "Неофициална публикация",
+      "verified": false
+    },
+    {
+      "id": "421a697bc3cf29db",
+      "title": "Fortnite to Increase Pirate Shop Access Odds by 10x",
+      "source": "Fortnite News",
+      "url": "https://fortnitenews.com/fortnite-to-increase-pirate-shop-access-odds-by-10x/",
+      "date": "Wed, 02 Dec 2026 22:20:31 GMT",
+      "type": "news",
+      "label": "Неофициална публикация",
+      "verified": false
+    },
+    {
+      "id": "72b534ae43c05032",
+      "title": "BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +46 new (The Shadow of Ariella, PAC-MAN, Portable Playmaker, Eh Crown, PAC-MAN, +41 more) - -43 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 02 Dec 2026 12:34:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
