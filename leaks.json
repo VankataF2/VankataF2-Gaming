@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:45:15.778866+00:00",
+  "updated_at": "2026-12-04T17:38:28.948073+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1047,6 +1047,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 03 Dec 2026 15:34:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "e3a2f9a0ea0daa02",
+      "title": "Item Shop, Epic Content Pages - +44 new (The Mandalorian (Pen & Ink), Marshall Never More, Sleetskull, Rap Monster, Beskar Spear, +39 more) - -50 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Fri, 04 Dec 2026 08:50:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
