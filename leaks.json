@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T00:28:04.292150+00:00",
+  "updated_at": "2026-12-05T08:15:15.484495+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1077,6 +1077,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 04 Dec 2026 17:40:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "8abc119f7d33f950",
+      "title": "Item Shop, Epic Content Pages - +47 new (Nike Air Force 1 '07 'Dirty Triple White', Pick Axis, Arctic Intel, There She Goes, Icy Oath, +42 more) - -50 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 05 Dec 2026 00:33:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
