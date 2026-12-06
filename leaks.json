@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:07:57.295865+00:00",
+  "updated_at": "2026-12-06T13:48:00.170849+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1167,6 +1167,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sat, 05 Dec 2026 23:45:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "ccfc64528ae81d51",
+      "title": "Build update: ++Fortnite+Release-44.00-CL-61084164",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sun, 06 Dec 2026 05:32:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
