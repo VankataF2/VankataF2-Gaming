@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:43:41.946653+00:00",
+  "updated_at": "2026-12-08T13:51:37.969415+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1227,6 +1227,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 07 Dec 2026 14:36:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "b5468548542470f3",
+      "title": "BR Cosmetics, Jam Tracks, Item Shop, Epic Content Pages - +73 new (Airlift, Kyle Broflovski, Drill-Bit Destroyer, Butters Stotch, Meowdas Sphynx, +68 more) - -78 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Tue, 08 Dec 2026 03:57:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
