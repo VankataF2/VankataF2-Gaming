@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:29:02.276259+00:00",
+  "updated_at": "2026-12-09T11:52:53.532993+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1257,6 +1257,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 08 Dec 2026 15:14:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "21313728cf88673d",
+      "title": "BR Cosmetics, Item Shop, AES Keys, Epic Content Pages - +57 new (Doomsday A, Me Rehúso, Echoes of Doom, Frozen Gear Bundle, Cozy Chomps, +52 more) - -23 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 09 Dec 2026 01:22:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
