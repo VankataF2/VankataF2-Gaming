@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:04:24.999977+00:00",
+  "updated_at": "2026-12-11T08:37:07.078188+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1287,6 +1287,36 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 10 Dec 2026 04:22:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "2dfc900dfcd1d018",
+      "title": "Palworld, Hello Neighbor, Stray, Reanimal Coming to Fortnite",
+      "source": "Fortnite News",
+      "url": "https://fortnitenews.com/palworld-hello-neighbor-stray-reanimal-coming-to-fortnite/",
+      "date": "Fri, 11 Dec 2026 04:19:06 GMT",
+      "type": "news",
+      "label": "Неофициална публикация",
+      "verified": false
+    },
+    {
+      "id": "98936cadcb621d13",
+      "title": "Final Fantasy VII Remake Series Coming to Fortnite",
+      "source": "Fortnite News",
+      "url": "https://fortnitenews.com/final-fantasy-vii-remake-series-coming-to-fortnite/",
+      "date": "Fri, 11 Dec 2026 03:05:07 GMT",
+      "type": "news",
+      "label": "Неофициална публикация",
+      "verified": false
+    },
+    {
+      "id": "8582940b6c1f4f5f",
+      "title": "BR Cosmetics, LEGO Cosmetics, Jam Tracks, AES Keys, Banners, Epic Content Pages - +25 new (Golden Spear & Shield, Po's Dumplings, Tortoise-Shell Restraint, Master Tigress, Po, +20 more)",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 10 Dec 2026 19:58:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
