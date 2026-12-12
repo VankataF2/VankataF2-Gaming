@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:37:07.078188+00:00",
+  "updated_at": "2026-12-12T02:02:28.747909+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1317,6 +1317,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 10 Dec 2026 19:58:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "4d1b16b17c8a6a1d",
+      "title": "BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +82 new (Cicada, adidas Superstar OG 'White', Elite Mongraal, Boom Bag, Air Jordan 4 Retro ‘Motorsports’, +77 more) - -67 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Fri, 11 Dec 2026 10:01:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
