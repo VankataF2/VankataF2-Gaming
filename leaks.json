@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:02:28.747909+00:00",
+  "updated_at": "2026-12-12T17:07:38.196643+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1327,6 +1327,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 11 Dec 2026 10:01:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "60589e53ac317d9a",
+      "title": "BR Cosmetics, Item Shop, News, Banners, Epic Content Pages - +67 new (Raphael, Soul Candy, Taming Flame, Oink Lid, Chest Bump, +62 more) - -35 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 12 Dec 2026 03:33:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
