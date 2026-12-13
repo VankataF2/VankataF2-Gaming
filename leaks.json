@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:07:38.196643+00:00",
+  "updated_at": "2026-12-13T06:58:28.381640+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1337,6 +1337,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sat, 12 Dec 2026 03:33:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "a9146284e2d182fb",
+      "title": "BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +4 new (Theodore Peterson, Neighborhood Watch, Infinite Hours Until 4 PM ET, Drake Outfits) - -2 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 12 Dec 2026 19:13:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
