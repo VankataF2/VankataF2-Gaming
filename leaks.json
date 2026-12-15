@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:23:41.893844+00:00",
+  "updated_at": "2026-12-15T07:51:01.595295+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1367,6 +1367,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 13 Dec 2026 23:58:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "99574a4f9e7690b3",
+      "title": "Item Shop - +75 new (Ski Boot, Mogul Master (USA), Fruit Punchers, Winter Ski Bundle (CAN), Alpine Ace (FRA), +70 more) - -45 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 14 Dec 2026 13:16:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
