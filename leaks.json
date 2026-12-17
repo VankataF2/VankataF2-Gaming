@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:27:48.629342+00:00",
+  "updated_at": "2026-12-17T02:40:40.194867+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1407,6 +1407,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Wed, 16 Dec 2026 15:45:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "014b464d8b5dabd0",
+      "title": "Jam Tracks, Item Shop, Epic Content Pages - +2 new (Naughty List, Milk N Cookies)",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 16 Dec 2026 22:51:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
