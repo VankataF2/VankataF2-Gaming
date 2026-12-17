@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:56:23.460607+00:00",
+  "updated_at": "2026-12-17T20:16:24.320056+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1437,6 +1437,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 17 Dec 2026 09:23:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "4cc1267d6f225735",
+      "title": "BR Cosmetics, Item Shop, News, Epic Content Pages - +15 new (Plastic Patroller, Snow Globe, Birdshot, Snackshot, Toy Trooper, +10 more) - -2 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 17 Dec 2026 15:57:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
