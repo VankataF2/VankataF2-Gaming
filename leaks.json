@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:08:14.190417+00:00",
+  "updated_at": "2026-12-17T15:56:23.460607+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1427,6 +1427,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 17 Dec 2026 02:58:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "c21ab69cbfaabbb7",
+      "title": "BR Cosmetics, Jam Tracks, Banners - +2 new (Carol of the Bells, Deck The Wall)",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 17 Dec 2026 09:23:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
