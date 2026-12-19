@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:02:14.051431+00:00",
+  "updated_at": "2026-12-19T05:32:51.548830+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1497,6 +1497,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 18 Dec 2026 20:42:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "be8ae13e1e4473a5",
+      "title": "BR Cosmetics, Item Shop, News, AES Keys, Epic Content Pages - +46 new (Spend Dat, Thumper, Opaline Scabbard, Brix Barton, Snowy Song, +41 more) - -50 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 19 Dec 2026 00:03:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
