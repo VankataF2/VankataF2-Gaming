@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:37:11.941197+00:00",
+  "updated_at": "2026-12-20T07:28:51.369544+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1557,6 +1557,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sat, 19 Dec 2026 22:44:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "25e58a4fa6463ed7",
+      "title": "Item Shop, News - +41 new (Twinkle Team Bundle, Core Knight Talus, Belles of Winter Bundle, Cozy Jonesy, Fishy & Festive, +36 more) - -53 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sun, 20 Dec 2026 01:38:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
