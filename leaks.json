@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:52:09.277450+00:00",
+  "updated_at": "2026-12-21T06:43:36.669097+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1597,6 +1597,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 20 Dec 2026 18:41:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "d30f4d67458a11f5",
+      "title": "BR Cosmetics, Item Shop, AES Keys - +56 new (KGB, Snowcapped, Reina, Yuletide Ranger, KGB, +51 more) - -50 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 21 Dec 2026 01:25:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
