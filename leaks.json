@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:29:57.384236+00:00",
+  "updated_at": "2026-12-21T23:12:38.463085+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1607,6 +1607,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 21 Dec 2026 01:25:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "687f6c8962b07e93",
+      "title": "BR Cosmetics, Item Shop, News - +2 new (Open Four Presents for Snaffle, More Sprite Dust and XP) - -2 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 21 Dec 2026 17:30:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
