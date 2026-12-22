@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:37:27.317290+00:00",
+  "updated_at": "2026-12-22T23:38:05.432324+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1647,6 +1647,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 22 Dec 2026 12:53:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "46896a1d43203ef1",
+      "title": "BR Cosmetics, Cars, Jam Tracks, Item Shop, News, AES Keys, Epic Content Pages - +23 new (Glep, Smiling Friend, Allan Red, Charlie Dompler, Pim, +18 more) - -1 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Tue, 22 Dec 2026 19:47:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
