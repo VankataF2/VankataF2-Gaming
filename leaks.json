@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:12:38.463085+00:00",
+  "updated_at": "2026-12-22T04:01:33.305046+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1617,6 +1617,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 21 Dec 2026 17:30:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "37c00fccb4a13e6c",
+      "title": "BR Cosmetics, Cars, Instruments, LEGO Kits, Item Shop, AES Keys, Epic Content Pages - +4 new (Snowflake, Holiday Kim K, Selfie Control, Kim’s Cozy Tote)",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 21 Dec 2026 23:46:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
