@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:38:05.432324+00:00",
+  "updated_at": "2026-12-23T04:22:47.665394+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1657,6 +1657,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 22 Dec 2026 19:47:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "30bdc78b1fa53f36",
+      "title": "Item Shop - +55 new (Omission, Nike Dunk Hi 'Pink Prime', Hippo Stompers, Kim's Kit, Air Jordan 4 OG 'White Cement', +50 more) - -43 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 23 Dec 2026 00:07:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
