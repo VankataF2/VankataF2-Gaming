@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:42:52.957483+00:00",
+  "updated_at": "2026-12-23T18:31:48.976831+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1667,6 +1667,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Wed, 23 Dec 2026 00:07:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "4f7b98abf54582de",
+      "title": "BR Cosmetics, Cars, LEGO Cosmetics, Jam Tracks, Item Shop, AES Keys - +34 new (Gifted Game Console, Cyborg's Stocking, Snuggly Silkie, Murder Drone Wings, Solver Wings, +29 more)",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 23 Dec 2026 14:10:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
