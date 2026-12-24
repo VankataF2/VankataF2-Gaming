@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:10:45.719783+00:00",
+  "updated_at": "2026-12-24T23:09:27.413083+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1717,6 +1717,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 24 Dec 2026 14:44:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "faaeaee26e03ce95",
+      "title": "News, Epic Content Pages",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 24 Dec 2026 20:26:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
