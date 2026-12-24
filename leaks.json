@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:52:02.947318+00:00",
+  "updated_at": "2026-12-24T18:10:45.719783+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1707,6 +1707,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 24 Dec 2026 06:59:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "86d1e996a7d813ec",
+      "title": "News - +1 new (Find Frozen Sprite Variants) - -1 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 24 Dec 2026 14:44:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
