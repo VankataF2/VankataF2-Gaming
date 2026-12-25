@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:09:27.413083+00:00",
+  "updated_at": "2026-12-25T03:16:49.717103+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1727,6 +1727,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 24 Dec 2026 20:26:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "5da6fd991f6af4c9",
+      "title": "BR Cosmetics, Cars, Item Shop, AES Keys, Epic Content Pages - +69 new (BAD, Ferrari FXX-K EVO, Heated, Crystalized, Jeweled, +64 more) - -49 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Fri, 25 Dec 2026 00:31:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
