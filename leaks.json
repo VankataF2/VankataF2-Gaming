@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:04:38.696824+00:00",
+  "updated_at": "2026-12-26T02:29:25.287333+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1767,6 +1767,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 25 Dec 2026 20:27:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "e887d003a7524fca",
+      "title": "Item Shop, Epic Content Pages - +54 new (Hulk, Fox Clan Protector, Special Delivery Bundle, Crafted Cardboard, Scope Satchel, +49 more) - -28 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 26 Dec 2026 00:24:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
