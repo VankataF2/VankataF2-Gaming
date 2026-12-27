@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:45:44.308274+00:00",
+  "updated_at": "2026-12-27T21:13:27.607539+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1827,6 +1827,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 27 Dec 2026 16:27:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "09055b65e620c0e6",
+      "title": "Item Shop, Epic Content Pages",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sun, 27 Dec 2026 20:52:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
