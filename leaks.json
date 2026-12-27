@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:43:40.458464+00:00",
+  "updated_at": "2026-12-27T16:45:44.308274+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1817,6 +1817,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 27 Dec 2026 09:09:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "afaaa51e8aeaa5fd",
+      "title": "BR Cosmetics, Item Shop",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sun, 27 Dec 2026 16:27:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
