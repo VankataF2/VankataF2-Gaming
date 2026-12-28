@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:13:27.607539+00:00",
+  "updated_at": "2026-12-28T01:27:20.767970+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1837,6 +1837,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Sun, 27 Dec 2026 20:52:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "10f7f61358bb1298",
+      "title": "Item Shop - +51 new (Corrupted Voyager, Winter Wonder Skye, Xenopod, Sakura & Blanka Gear Bundle, Guile's Knuckle Buster, +46 more) - -48 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 28 Dec 2026 00:32:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
