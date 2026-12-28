@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:37:24.739376+00:00",
+  "updated_at": "2026-12-28T19:39:57.268143+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1847,6 +1847,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 28 Dec 2026 00:32:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "01d4cbdeccfcac8d",
+      "title": "BR Cosmetics, Item Shop, News - +1 new (More Sprite Dust and XP) - -1 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Mon, 28 Dec 2026 18:28:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
