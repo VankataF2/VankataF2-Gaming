@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:39:57.268143+00:00",
+  "updated_at": "2026-12-29T02:43:36.329422+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1857,6 +1857,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Mon, 28 Dec 2026 18:28:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "4a22ebeefb4ffc92",
+      "title": "Item Shop, Epic Content Pages - +79 new (DP's Bass, Green Herb, Hot Rod, Wolverine's Axe, Attaché Case, +74 more) - -52 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Tue, 29 Dec 2026 02:02:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
