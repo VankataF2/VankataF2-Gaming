@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:19:49.335132+00:00",
+  "updated_at": "2026-12-29T18:11:58.768340+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1867,6 +1867,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 29 Dec 2026 02:02:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "79c82a9b20e1e855",
+      "title": "Jam Tracks, Item Shop, News - +5 new (Rock N Roll All Nite, hate that i made you love me, What I've Done, Burning Heart, Stand with Doctor Doom or the Avengers) - -1 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Tue, 29 Dec 2026 17:40:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
