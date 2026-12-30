@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:50:07.031631+00:00",
+  "updated_at": "2026-12-30T04:32:24.741947+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1887,6 +1887,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Tue, 29 Dec 2026 23:00:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "51bcff52f4faba60",
+      "title": "Item Shop - +43 new (Bao Basket, Slurpy Slush'em, Kernel Poppy, Catwoman Zero, Batman Beyond, +38 more) - -41 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Wed, 30 Dec 2026 03:25:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
