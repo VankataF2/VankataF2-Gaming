@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:50:37.920441+00:00",
+  "updated_at": "2026-12-31T00:48:21.636462+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1897,6 +1897,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Wed, 30 Dec 2026 03:25:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "27c19f604e2ca4ff",
+      "title": "Item Shop, Epic Content Pages - +70 new (Llama Bell, Stitchy Steppers, Masquerade Nisha, Toy Story Alien Bundle, Gala Glimmer, +65 more) - -33 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Thu, 31 Dec 2026 00:16:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
