@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:21:43.272727+00:00",
+  "updated_at": "2027-01-01T09:59:03.128908+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1927,6 +1927,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Thu, 31 Dec 2026 21:41:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "7714a1f3fbbba5c8",
+      "title": "Item Shop, Epic Content Pages - +24 new (The Fazbear Band, Chica the Chicken, Bonnie the Rabbit, Ceremonial Gong, Chica Chicake, +19 more) - -86 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Fri, 01 Jan 2027 02:23:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
