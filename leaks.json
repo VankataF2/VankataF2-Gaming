@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:59:24.825727+00:00",
+  "updated_at": "2027-01-01T23:24:47.879121+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1937,6 +1937,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 01 Jan 2027 02:23:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "c55c44f57eb7d2f1",
+      "title": "News - +1 new (Infinite Hours This Saturday) - -1 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Fri, 01 Jan 2027 18:03:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
