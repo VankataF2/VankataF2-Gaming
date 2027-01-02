@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:35:21.630837+00:00",
+  "updated_at": "2027-01-02T11:01:05.344906+00:00",
   "items": [
     {
       "id": "d25f273977ae0b99",
@@ -1957,6 +1957,16 @@
       "source": "Fortnite Datamining",
       "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
       "date": "Fri, 01 Jan 2027 23:56:00 GMT",
+      "type": "datamining",
+      "label": "Открита промяна в играта",
+      "verified": false
+    },
+    {
+      "id": "c06c6e23a1d04404",
+      "title": "BR Cosmetics, Cars, Item Shop, News, AES Keys - +60 new (ICONIC BY MISTAKE, Ford Mustang Shelby GT350R RLE, 98, Resistor, Apex Rider, +55 more) - -75 removed",
+      "source": "Fortnite Datamining",
+      "url": "https://github.com/Fortnite-Datamining/Fortnite-Datamining/commits/main",
+      "date": "Sat, 02 Jan 2027 04:52:00 GMT",
       "type": "datamining",
       "label": "Открита промяна в играта",
       "verified": false
